@@ -1,0 +1,5 @@
+node_modules
+dist
+# file con la chiave segreta: NON va su GitHub
+.env.local
+*.local

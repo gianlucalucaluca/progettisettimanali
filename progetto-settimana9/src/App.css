@@ -1,0 +1,56 @@
+/* sfondo scuro di tutta la pagina */
+body {
+  background-color: #141414;
+  color: #ffffff;
+}
+
+/* navbar */
+.netflix-navbar {
+  background-color: #221f1f;
+}
+
+.netflix-logo {
+  color: #e50914;
+  font-weight: 800;
+  font-size: 1.6rem;
+  letter-spacing: 1px;
+}
+
+.netflix-logo:hover {
+  color: #e50914;
+}
+
+.search-input {
+  max-width: 200px;
+}
+
+/* poster delle gallerie */
+.poster {
+  width: 100%;
+  aspect-ratio: 2 / 3; /* tutti i poster alti uguali */
+  object-fit: cover; /* l'immagine riempie il box senza deformarsi */
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+/* EXTRA: zoom al passaggio del mouse */
+.poster:hover {
+  transform: scale(1.08);
+  position: relative;
+  z-index: 1;
+}
+
+/* footer */
+.netflix-footer {
+  color: #808080;
+  font-size: 0.9rem;
+}
+
+.netflix-footer a {
+  color: #808080;
+  text-decoration: none;
+}
+
+.netflix-footer a:hover {
+  text-decoration: underline;
+}
